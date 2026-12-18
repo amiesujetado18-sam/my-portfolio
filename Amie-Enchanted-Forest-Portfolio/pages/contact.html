@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Get in touch with Amie Sujetado.">
+
+    <title>Contact | Amie's Portfolio</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Leaflet map stylesheet -->
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+
+    <script src="../js/script.js" defer></script>
+    <script src="../js/places.js" defer></script>
+</head>
+
+<body class="inner-page contact-page">
+
+    <!-- Forest effects -->
+    <div class="fireflies" aria-hidden="true"></div>
+    <div class="contact-water" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <header class="topbar inner-topbar">
+
+        <a class="logo" href="../index.html">
+            <span class="leaf">❧</span>
+            Amie's Portfolio
+        </a>
+
+        <button class="menu-button"
+            aria-label="Toggle navigation"
+            aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navigation">
+            <a href="../index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+
+    </header>
+
+    <main class="contact-content">
+
+        <!-- Introduction -->
+        <section class="contact-heading">
+
+            <p class="eyebrow">✦ A LITTLE CONNECTION ACROSS THE RIVER ✦</p>
+
+            <h1>Let's Meet at the <em>Bridge.</em></h1>
+
+            <p>
+                Every great connection begins with a simple hello.
+                Leave a message and let's start a conversation.
+            </p>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-layout">
+
+            <!-- Contact Form -->
+            <div class="contact-form">
+
+                <p class="eyebrow">SEND A MESSAGE</p>
+
+                <h2>Leave a little <em>hello.</em></h2>
+
+                <form id="contactForm">
+
+                    <label for="name">Your Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="you@example.com"
+                        required
+                    >
+
+                    <label for="message">Your Message</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write something..."
+                        required
+                    ></textarea>
+
+                    <button type="submit" class="gold-button">
+                        Send a Message ↗
+                    </button>
+
+                    <p id="formMessage" aria-live="polite"></p>
+
+                </form>
+
+                <p class="form-note">
+                    I'd love to hear from you!
+                </p>
+
+            </div>
+
+            <!-- Contact Information -->
+            <div class="contact-information">
+
+                <p class="eyebrow">FIND YOUR WAY TO ME</p>
+
+                <h2>A little place in <em>Bukidnon.</em></h2>
+
+                <div class="contact-detail">
+                    <span>⌖</span>
+                    <div>
+                        <small>LOCATION</small>
+                        <p>Manolo Fortich, Bukidnon, Philippines</p>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <span>⌘</span>
+                    <div>
+                        <small>GITHUB</small>
+                        <p>
+                            <a href="https://github.com/amiesujetado18-sam"
+                               target="_blank" rel="noopener">
+                                My GitHub Profile ↗
+                            </a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+    <span>✉</span>
+
+    <div>
+        <small>EMAIL</small>
+        <p>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=YOUR_EMAIL@gmail.com"
+               target="_blank"
+               rel="noopener noreferrer">
+                amiesujetado18@gmail.com ↗
+            </a>
+        </p>
+    </div>
+</div>
+
+        <div class="bridge-message">
+             <span>✧</span>
+              <p> "For I know the plans for you, plans to prosper
+                 and not to harm, Plans to give you hope and future."
+    </p>
+    <small>— Jeremiah 29:11 (My favorite Bible verse)</small>
+</div>
+        </section>
+
+        <!-- Location Map -->
+        <section class="contact-map-section">
+
+            <div class="map-introduction">
+                <p class="eyebrow">✦ PLACES AROUND MY WORLD</p>
+
+                <h2>Explore My <em>Map.</em></h2>
+
+                <p>
+                    A few familiar places around Manolo Fortich,
+                    Bukidnon.
+                </p>
+            </div>
+
+            <div id="portfolioMap"></div>
+
+        </section>
+
+        <!-- Ending -->
+        <section class="contact-ending">
+            <span>✧</span>
+            <h2>Until our paths <em>cross again.</em></h2>
+            <p>Madakel tungkay ha Salamat </p>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <span>© 2026 Amie Sujetado</span>
+        <span>Made with curiosity ✦</span>
+    </footer>
+
+</body>
+</html>
